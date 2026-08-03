@@ -20,3 +20,6 @@ build/
 # OS
 Thumbs.db
 Desktop.ini
+
+# Embedded git repo (Source)
+Source/
