@@ -1,0 +1,22 @@
+# Backups e cópias
+Backup/
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
